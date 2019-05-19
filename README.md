@@ -1,2 +1,2 @@
 # Predicting-Marital-Status-Machine-Learning
-Jupyter notebook using scikit-learn to develop a model that can identify that an individual is married given health care data with a near 95% accuracy. This is a binary classification problem which uses the logistic regression model. Random forest is also tested but is worse in performance
+Jupyter notebook using scikit-learn to develop a model that can identify that an individual is married given health care data with a near 95% accuracy. This is a binary classification problem which uses the logistic regression model for training. Random forest is also tested but is worse in performance. The two datasets were found on Kaggle and posted by user [SaumyaAgarwal](https://www.kaggle.com/asaumya) and is titled *healthcare data*.
