@@ -22,7 +22,10 @@ An AI-assisted re-check of the notebook in 2026 (Claude, reviewed by me) found t
 | **Approach** | Drop ID, gender, work type, residence and stroke. Encode the categorical columns. Make a random split of about 50% training, 26% test and 24% validation. Fit a 10-tree random forest and a logistic regression, pick the better one on the test set, and confirm it on validation. |
 | **Result** | Logistic regression: 86.3% accuracy on validation (5,987 of 6,939), versus 74.3% for always predicting the majority class. |
 | **Stack** | Python, pandas, NumPy, scikit-learn, Jupyter |
-| **Context** | Built in May 2019 as the final project for a Big Data seminar at Hunter College. It was my first supervised learning project. |
+| **Context** | Built in May 2019 as the final project for the Big Data seminar at Hunter College, taught by Professor Lei Xie. It was my first supervised learning project. |
+
+## How this repo was made
+I built this in May 2019 as the final project for the Big Data seminar at Hunter College, taught by Professor Lei Xie, and the code is unchanged since. I wrote this README together with Claude in 2026. The "second look" findings came from a re-check of the notebook that Claude ran and I reviewed.
 
 ## Results
 Married is the majority class: about three in four records.
@@ -50,9 +53,6 @@ mkdir healthcare-data && cp train_2v.csv test_2v.csv healthcare-data/
 jupyter notebook "Predicting Marital Status .ipynb"
 ```
 The notebook reads from `healthcare-data/`. The CSVs are the dataset as published on Kaggle; credit to its publisher, Saumya Agarwal.
-
-## How this repo was made
-The code is unchanged from 2019. I wrote this README together with Claude in 2026. The "second look" findings came from a re-check of the notebook that Claude ran and I reviewed.
 
 ---
 <sub>Built by <b>Shane Lester</b>, data analytics director building AI products for pricing, billing and data quality. <a href="https://www.linkedin.com/in/shane-l">LinkedIn</a> · <a href="https://github.com/Shane-Lester100">GitHub</a></sub>
