@@ -25,7 +25,7 @@ An AI-assisted re-check of the notebook in 2026 (Claude, reviewed by me) found t
 | **Context** | Built in May 2019 as the final project for the Big Data seminar at Hunter College, taught by Professor Lei Xie. It was my first supervised learning project. |
 
 ## How this repo was made
-I built this in May 2019 as the final project for the Big Data seminar at Hunter College, taught by Professor Lei Xie, and the code is unchanged since. I wrote this README together with Claude in 2026. The "second look" findings came from a re-check of the notebook that Claude ran and I reviewed.
+I built this in May 2019 as the final project for the Big Data seminar at Hunter College, taught by Professor Lei Xie, and the code is unchanged since. I updated this README from the original, which is available below, with Claude. The "second look" findings came from a re-check of the notebook that Claude ran and I reviewed.
 
 ## Results
 Married is the majority class: about three in four records.
