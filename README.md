@@ -12,7 +12,7 @@
 
 Can basic health data (age, blood pressure, heart disease, glucose, BMI and smoking) tell you whether someone has ever been married? This notebook cleans a public Kaggle healthcare dataset, splits it into training, test and validation sets, and compares a random forest with logistic regression. Logistic regression won and was confirmed on the held-out validation set at **86.3% accuracy, against a 74.3% baseline** from always guessing "married."
 
-When I re-read the notebook in 2026, I found that the 2019 write-up got two things wrong: it described the classes backwards, and it quoted "near 95%" as if it were overall accuracy. The notebook's code and numbers are unchanged. The [second look](#a-second-look-2026) below explains what the numbers actually say.
+An AI-assisted re-check of the notebook in 2026 (Claude, reviewed by me) found that the 2019 write-up got two things wrong: it described the classes backwards, and it quoted "near 95%" as if it were overall accuracy. The notebook's code and numbers are unchanged. The [second look](#a-second-look-2026) below explains what the numbers actually say.
 
 ## At a glance
 | | |
@@ -50,6 +50,9 @@ mkdir healthcare-data && cp train_2v.csv test_2v.csv healthcare-data/
 jupyter notebook "Predicting Marital Status .ipynb"
 ```
 The notebook reads from `healthcare-data/`. The CSVs are the dataset as published on Kaggle; credit to its publisher, Saumya Agarwal.
+
+## How this repo was made
+The code is unchanged from 2019. I wrote this README together with Claude in 2026. The "second look" findings came from a re-check of the notebook that Claude ran and I reviewed.
 
 ---
 <sub>Built by <b>Shane Lester</b>, data analytics director building AI products for pricing, billing and data quality. <a href="https://www.linkedin.com/in/shane-l">LinkedIn</a> · <a href="https://github.com/Shane-Lester100">GitHub</a></sub>
